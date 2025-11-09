@@ -14,6 +14,7 @@ import com.amijul.commerce.domain.navigation.bottomNavItems
 import com.amijul.commerce.presentaion.home.accountpage.AccountPage
 import com.amijul.commerce.presentaion.home.component.BottomBar
 import com.amijul.commerce.presentaion.home.homepage.HomePage
+import com.amijul.commerce.presentaion.home.orderpage.OrdersPage
 
 
 @Composable
@@ -35,7 +36,7 @@ fun Home(
         ) {
             when(val screen = navState.value){
                 Route.Home -> HomePage(Modifier.background(Color(0xFFFFBFC0)))
-                Route.Order -> OrderPage(Modifier)
+                Route.Order -> OrdersPage(modifier = Modifier)
                 Route.Account -> AccountPage(Modifier)
             }
         }

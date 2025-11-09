@@ -8,4 +8,4 @@ data class AccountUser(
 )
 
 fun userData(): AccountUser =
-    AccountUser(name = "Aditi Halder", email = "Ahalder97@gmail.com", isLogin = true)
+    AccountUser(name = "Amijul Mondal", email = "amijul@gmail.com", isLogin = true)
